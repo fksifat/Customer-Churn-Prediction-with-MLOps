@@ -137,6 +137,10 @@ models/
 *.h5
 *.joblib
 
+# DVC
+.dvc/
+!data/**/*.dvc
+
 # Logs
 logs/
 *.log
